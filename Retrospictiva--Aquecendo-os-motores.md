@@ -1,22 +1,19 @@
 Data: 29/04/2021
 
 ### Manter
-- Resolução dos problemas de logica
-- Padrao das documentações 
+- Resolução dos problemas de lógica
+- Padrão das documentações 
 
 ### Melhorar
-- Fixar horario da daily
-- a comunicação quanto tiver tarefas em review
-- praticas de commits  de todas as etapas da resolução 
+- Fixar horário da daily
+- A comunicação quanto tiver tarefas em review
+- Práticas de commits de todas as etapas da resolução 
 
 ### Adicionar
-- call rapida com o mentor
+- Call rápida com o mentor
 
 ## Comentários Gerais 
-
-- 
-
-- 
+ 
 
 
                           # Bora pra cima 
