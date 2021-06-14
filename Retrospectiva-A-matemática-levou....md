@@ -4,12 +4,12 @@ Data: 14/06/2021
 - Padrão das documentações 
 - Call rápida com o mentor
 - A comunicação quanto tiver tarefas em review
-
-### Melhorar
 - Práticas de commits de todas as etapas da resolução 
 
-### Adicionar
+### Melhorar
 - Mentor olhar commits
+
+### Adicionar
 - Colocar o GitHub como fonte de pesquisa
 
 ### Comentários Gerais 
