@@ -8,9 +8,10 @@ Data: 29/06/2021
 
 ### Melhorar
 - Mentor olhar commits
+- Colocar o GitHub como fonte de pesquisa
 
 ### Adicionar
-- Colocar o GitHub como fonte de pesquisa
+
 
 ### Comentários Gerais 
 
