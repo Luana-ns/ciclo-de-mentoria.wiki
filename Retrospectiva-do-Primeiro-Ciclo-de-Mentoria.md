@@ -10,7 +10,7 @@ A mentorada mandou muito bem e, embora não termos abrido o leque em ferramentas
 
 ### Sentimento do mentorado
 
-O ciclo foi muito produtivo e de muito aprendizado. Tenho a sensação de missão cumprida, após ver que tudo que havíamos planejado foi consolidado e o quanto aprendi ao longo desses meses. Contar com o suporte e direcionamento do mentor foi essencial e contribuiu muito para minha formação neste primeiro ciclo. 
+O ciclo foi muito produtivo e de muito aprendizado. Tenho a sensação de missão cumprida, após ver que tudo que havíamos planejado foi consolidado e o quanto aprendi ao longo desses meses. Contar com o suporte e direcionamento do mentor foi essencial e contribuiu muito para minha formação. 
 
 ### Recomendações para o próximo ciclo
 
